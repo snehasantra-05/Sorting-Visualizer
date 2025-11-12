@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorting Visualizer | Sneha Santra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="intro-content">
+      <h1>Hi, I'm <span class="name">Sneha Santra</span></h1>
+      <p>Aspiring AI &amp; ML Engineer • Creative Coder</p>
+      <p>Welcome to my <strong>Sorting Visualizer</strong>.</p>
+      <button id="enter-btn" class="fade-in delay3"> Start Visualization</button>
+    </div>
+  </section>
+
+  <!-- Visualizer -->
+  <div id="visualizer" class="hidden">
+    <header>
+      <div class="controls">
+        <label>Algorithm:</label>
+        <select id="algo">
+          <option value="bubble">Bubble</option>
+          <option value="selection">Selection</option>
+          <option value="insertion">Insertion</option>
+          <option value="merge">Merge</option>
+          <option value="quick">Quick</option>
+          <option value="heap">Heap</option>
+        </select>
+
+        <label>Array Size:</label>
+        <input type="range" id="size" min="5" max="150" value="40" />
+
+        <label>Speed:</label>
+        <input type="range" id="speed" min="1" max="200" value="50" />
+      </div>
+
+      <div class="actions">
+        <input type="text" id="customInput" placeholder="Enter numbers e.g. 12 5 9 3 15" />
+        <button id="applyInput">Apply</button>
+        <button id="generate">Generate</button>
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+
+        <label id="labelToggleContainer">
+          <input type="checkbox" id="toggleNumbers" checked />
+          <span>Show Numbers</span>
+        </label>
+
+        <label id="colorModeContainer">
+          <input type="checkbox" id="toggleColorMode" checked />
+          <span>Dark Mode</span>
+        </label>
+      </div>
+    </header>
+
+    <!-- Time Complexcity Box -->
+    <div id="complexity-info" class="complexity-box">
+      <h3>Time Complexity</h3>
+      <p><strong>Best:</strong> —</p>
+      <p><strong>Average:</strong> —</p>
+      <p><strong>Worst:</strong> —</p>
+    </div>
+
+    <!-- bars render here -->
+    <div id="stage"></div>
+
+    <footer>
+      <p>Designed &amp; Developed by <strong>Sneha Santra</strong></p>
+    </footer>
+  </div>
+
+  <!-- script placed at the end so DOM elements exist -->
+  <script src="script.js"></script>
+</body>
+</html>
